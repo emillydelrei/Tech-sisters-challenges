@@ -14,7 +14,7 @@
 
 ---
 
-## Enunciado
+## Desafio 2
 
 > Desafio proposto pela comunidade **Tech Sisters** (Desafio do Código).
 

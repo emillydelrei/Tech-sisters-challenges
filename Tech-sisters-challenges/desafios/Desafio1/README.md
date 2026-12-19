@@ -15,7 +15,7 @@
 </p>
 
 ---
-## Enunciado
+## Desafio 1
 
 > Desafio proposto pela comunidade **Tech Sisters** (Desafio do Código).
 

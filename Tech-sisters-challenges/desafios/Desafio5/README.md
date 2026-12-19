@@ -11,7 +11,7 @@
 
 ---
 
-## Enunciado
+## Desafio 5
 
 > Desafio proposto pela comunidade **Tech Sisters** (Desafio #05 — Controle do Consumo de Energia).
 

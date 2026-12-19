@@ -11,7 +11,7 @@
 
 ---
 
-## Enunciado
+## Desafio 3
 
 > Desafio proposto pela comunidade **Tech Sisters** (Desafio #03 — Meta de Passos).
 

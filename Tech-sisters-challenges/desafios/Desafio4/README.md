@@ -10,7 +10,7 @@
 
 ---
 
-## Enunciado
+## Desafio 4
 
 > Desafio proposto pela comunidade **Tech Sisters** (Desafio #04 — Compra Parcelada).
 
