@@ -28,7 +28,7 @@ Este repositório reúne os desafios de programação que resolvi com a comunida
 | 02 | Informações do Usuário   | `Scanner` · `String` · saída formatada     | [Abrir desafio](desafios/Desafio2/README.md) |
 | 03 | Meta de Passos           | `if / else` · operadores de comparação     | [Abrir desafio](desafios/Desafio3/README.md) |
 | 04 | Compra Parcelada         | cálculos · `double` · formatação de valores| [Abrir desafio](desafios/Desafio4/README.md) |
-| 05 | Consumo de Energia       | regras de cálculo · condicionais           | [Abrir](./desafio-05)                        |
+| 05 | Consumo de Energia       | regras de cálculo · condicionais           | [Abrir](desafio/Desafio5/README.md)          |
 | 06 | Validação de Senha Forte | `String` · validação de regras · `boolean` | [Abrir](./desafio-06)                        |
 
 
