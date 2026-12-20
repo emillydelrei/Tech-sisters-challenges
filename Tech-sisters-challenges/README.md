@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0764,50:6D28D9,100:A78BFA&height=190&section=header&text=Tech%20Sisters&fontSize=44&fontColor=ffffff&desc=Code%20Challenges&descSize=20&descAlignY=62" alt="Tech Sisters Code Challenges" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0764,50:6D28D9,100:A78BFA&height=190&section=header&text=Tech%20Sisters&fontSize=44&fontColor=ffffff&desc=Code%20Challenges&descSize=20&descAlignY=62" alt="Code Challenges Tech Sisters " />
 
 
 ![Java](https://img.shields.io/badge/Java-4C1D95?style=for-the-badge&logo=openjdk&logoColor=white)
