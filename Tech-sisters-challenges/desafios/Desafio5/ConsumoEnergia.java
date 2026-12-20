@@ -3,19 +3,21 @@ package Desafio5;
 import java.util.Scanner;
 
 public class ConsumoEnergia {
-    public static void ConsumoEnergia(String[] args) {
-
+    public static void main(String[] args) {
+   int neutro=1;
         Scanner scaner = new Scanner(System.in);
 
-        int quantidadeDias = 0;
         int informeKLW = 0;
 
-        System.out.println("Quantidade de dias: ");
-        quantidadeDias = scaner.nextInt();
+        int quantidadeDias = Verifica.validaSafe(scaner,"Informe a quantidade de dias ");
 
-        System.out.println("Quantidade de informa de klw utilizada nesses dias :");
-        informeKLW = scaner.nextInt();
+        while (neutro<=quantidadeDias) {
+          int total= Verifica.numeroint(scaner, "digite a quantidade de KLV que foi ultilizada por dia : ");
+            informeKLW += total;
+           neutro++;
+        }
+        System.out.println(" o Consumo total foi de " + informeKLW+" KLV em "+quantidadeDias+" dias,");
+        System.out.println(" Sendo consumido em media " + informeKLW/quantidadeDias+" KLV por dia");
 
-        System.out.println(" o Consumo total foi de: "+ informeKLW);
     }
 }
