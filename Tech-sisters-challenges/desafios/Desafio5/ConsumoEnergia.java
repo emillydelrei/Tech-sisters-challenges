@@ -29,7 +29,7 @@ public class ConsumoEnergia {
 
             System.out.println("Entrada invalida.");
         }
-
+scaner.close();
 
     }
 }

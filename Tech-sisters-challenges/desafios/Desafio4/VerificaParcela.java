@@ -40,4 +40,5 @@ public class VerificaParcela {
             System.out.printf("O total excede o limite de R$ 250,00 para parcelar em 5x.%n");
         }
     }
+
 }

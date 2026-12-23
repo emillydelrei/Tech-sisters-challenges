@@ -33,6 +33,7 @@ public class ValidaSenha {
         } while (!valida);
 
         System.out.println("Senha válida!");
+    scanner.close();
     }
 
 }

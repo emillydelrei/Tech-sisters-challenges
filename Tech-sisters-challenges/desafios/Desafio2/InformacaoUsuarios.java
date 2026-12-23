@@ -23,7 +23,7 @@ public class InformacaoUsuarios {
 
 
 
-
+scanner.close();
 
  }
 }                                                                                                            
